@@ -11,7 +11,7 @@ permalink: /
   <meta name="description" content="Qingbo Liu, PhD student at Sun Yat-sen University. Robot learning, bimanual manipulation and mobile robotics. 刘青博，中山大学。">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/monogram.svg">
-  <link rel="stylesheet" href="assets/homepage.css">
+  <link rel="stylesheet" href="assets/homepage.css?v=2980fe60c9">
   <script src="assets/homepage.js" defer></script>
 </head>
 <body>
@@ -74,7 +74,7 @@ permalink: /
       <h2><svg aria-hidden="true"><use href="#book"/></svg><span lang="en">Research Papers</span><span lang="zh-CN">发表论文</span></h2>
       {% for paper in site.data.papers %}
       <article class="paper item">
-        <img src="{{ paper.cover }}" width="480" height="312" alt="">
+        <img src="{{ paper.cover }}" width="803" height="454" alt="">
         <div>
           <h3><a target="_blank" rel="noopener" href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3>
           <p class="paper-state"><span lang="en">Published</span><span lang="zh-CN">已发表</span></p>
