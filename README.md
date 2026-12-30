@@ -18,11 +18,11 @@
 | 头像 | [assets/portrait.webp](assets/portrait.webp) |
 | 网页结构、排版和交互 | [index.html](index.html) · [CSS](assets/homepage.css) · [JavaScript](assets/homepage.js) |
 
-论文的 `key` 需要唯一。学生项目的 `art` 对应 `assets` 中同名的 SVG 文件。模板原有的示例合集已在 [_config.yml](_config.yml) 中排除。
+论文的 `key` 需要唯一。模板原有的示例合集已在 [_config.yml](_config.yml) 中排除。
 
-## 科研项目图集
+## 科研项目与学生项目图集
 
-在 [项目数据](_data/projects.yml) 中维护双语标题、平台、技术和介绍。`cover` 是 16∶9 封面，`media` 按顺序列出视频和照片。文件都存放在 `assets/` 中，数据里只填文件名。`icon` 可选 `play` 和 `photo`。视频可用 `marks`、`marks_zh` 标记动作时间，例如 `6|香蕉~23|西瓜`。设置 `hidden: true` 可从页面隐藏某一项目，仓库里的记录仍然公开。
+在 [科研项目](_data/projects.yml) 和 [学生项目](_data/students.yml) 中分别维护双语标题、平台、技术和介绍。两个栏目使用同一种格式，`id` 在整页中必须唯一。`cover` 是 16∶9 封面，`media` 按顺序列出视频和照片。文件都存放在 `assets/` 中，数据里只填文件名。`icon` 可选 `play` 和 `photo`。视频可用 `marks`、`marks_zh` 标记动作时间，例如 `6|香蕉~23|西瓜`。设置 `hidden: true` 可从页面隐藏某一项目，仓库里的记录仍然公开。
 
 [项目样式](assets/projects.css) 和 [媒体查看器](assets/project-viewer.js) 共用首页的中英文切换按钮。
 

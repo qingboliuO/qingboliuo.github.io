@@ -1,6 +1,9 @@
 ---
 layout: null
 permalink: /
+project_sections:
+  - { key: projects, icon: box, en: Research Projects, zh: 科研项目 }
+  - { key: students, icon: student, en: Student Projects, zh: 学生项目 }
 ---
 <!doctype html>
 <html lang="en">
@@ -14,7 +17,7 @@ permalink: /
   <link rel="stylesheet" href="assets/homepage.css?v=2980fe60c9">
   <link rel="stylesheet" href="assets/projects.css">
   <script src="assets/homepage.js" defer></script>
-  <script src="assets/project-viewer.js?v=a1683abc0b" defer></script>
+  <script src="assets/project-viewer.js?v=2d77eb3753" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -107,10 +110,11 @@ permalink: /
       {% endfor %}
     </section>
     
-    <section id="projects" class="card" aria-labelledby="projects-heading">
-      <h2 id="projects-heading"><svg aria-hidden="true"><use href="#box"/></svg><span lang="en">Research Projects</span><span lang="zh-CN">科研项目</span></h2>
+    {% for group in page.project_sections %}
+    <section id="{{ group.key }}" class="card" aria-labelledby="{{ group.key }}-heading">
+      <h2 id="{{ group.key }}-heading"><svg aria-hidden="true"><use href="#{{ group.icon }}"/></svg><span lang="en">{{ group.en | escape }}</span><span lang="zh-CN">{{ group.zh | escape }}</span></h2>
       <div class="robot-projects">
-        {% for project in site.data.projects %}
+        {% for project in site.data[group.key] %}
         {% unless project.hidden %}
         {% if project.cover %}
         <article class="rp-row" id="project-{{ project.id | escape }}">
@@ -153,18 +157,7 @@ permalink: /
         {% endfor %}
       </div>
     </section>
-    <section id="students" class="card">
-      <h2><svg aria-hidden="true"><use href="#student"/></svg><span lang="en">Student Projects</span><span lang="zh-CN">学生项目</span></h2>
-      {% for project in site.data.students %}
-      <article class="proj item">
-        <img src="assets/{{ project.art }}.svg" width="360" height="234" alt="" loading="lazy">
-        <div>
-          <div lang="en"><h3>{{ project.title | escape }}</h3><p>{{ project.text_en | escape }}</p></div>
-          <div lang="zh-CN"><h3>{{ project.title_zh | escape }}</h3><p>{{ project.text_zh | escape }}</p></div>
-        </div>
-      </article>
-      {% endfor %}
-    </section>
+    {% endfor %}
     
   </div>
 </main>
