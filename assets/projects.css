@@ -1,0 +1,139 @@
+/* The page owns the heading and language toggle. Size the rows to its content column. */
+.robot-projects, .rp-dialog {
+  --rp-ink: #17283e;
+  --rp-blue: var(--accent);
+  --rp-dim: #56697e;
+}
+.robot-projects {container: projects / inline-size}
+.robot-projects .rp-row {
+  display: grid;
+  grid-template-columns: 35% minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(19px, 2.85cqw, 32px);
+  padding: 25px var(--inset);
+}
+.rp-row + .rp-row {border-top: 1px solid #dfe6eb}
+.rp-photo {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: 7px;
+  overflow: hidden;
+  background: #edf2f7;
+  cursor: zoom-in;
+}
+.rp-photo img {display: block; width: 100%; height: 100%; object-fit: contain}
+.rp-photo .rp-icon {
+  position: absolute;
+  right: 8px; bottom: 8px;
+  padding: 6px; width: 32px; height: 32px;
+  background: rgba(10,25,43,.72); color: white;
+  border-radius: 5px; opacity: 0;
+}
+.rp-photo:is(:hover,:focus-visible) .rp-icon {opacity: 1}
+.rp-text {min-width: 0; overflow-wrap: anywhere}
+.rp-text h3 {
+  font-size: clamp(18px, 2.37cqw, 22px);
+  color: var(--rp-ink);
+  line-height: 1.33;
+  letter-spacing: -.012em;
+  text-wrap: balance;
+}
+.rp-tech {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 11px;
+  margin: 7px 0 9px;
+  font-size: 14.5px;
+  color: var(--rp-dim);
+  line-height: 1.55;
+}
+.rp-tech strong {color: var(--rp-blue)}
+.rp-tech span::before {
+  content: ""; display: inline-block;
+  width: 1px; height: .9em; margin-right: 11px;
+  background: #c4d0dc; vertical-align: -.08em;
+}
+.rp-text p {font-size: 16px; line-height: 1.58; color: #344457; text-wrap: pretty}
+html[lang=zh-CN] .content .rp-text p {line-height: 1.76}
+.rp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px 20px;
+  margin: 10px 0 -5px;
+}
+.rp-actions a {
+  display: inline-flex; align-items: center;
+  gap: 7px; min-height: 34px;
+  color: var(--rp-blue); font-size: 15px;
+  font-weight: 700; line-height: 1.5; padding-block: 5px;
+}
+.rp-actions .rp-icon {width: 18px; height: 18px}
+.rp-actions a:hover,.rp-dialog a:hover {text-decoration: underline; text-underline-offset: 4px}
+@container projects (max-width: 740px) {
+  .rp-tech {column-gap: 8px}
+  .rp-tech span::before {margin-right: 8px}
+  .rp-actions {column-gap: 14px}
+  .rp-text p {font-size: 15.5px}
+}
+@container projects (max-width: 663px) {
+  .robot-projects .rp-row {grid-template-columns: minmax(0,1fr); gap: 16px; padding-block: 21px}
+  .rp-text h3 {font-size: 19px; line-height: 1.4; text-wrap: pretty}
+  .rp-actions {gap: 3px 16px; margin-top: 8px}
+  .rp-actions a {font-size: 14px; gap: 5px; min-height: 38px}
+  html[lang=zh-CN] .content .rp-text p {line-height: 1.7}
+}
+@container projects (max-width: 455px) {
+  .rp-tech {flex-direction: column; gap: 2px; font-size: 14px}
+  .rp-tech span::before {display: none}
+  .rp-actions {column-gap: 13px}
+}
+@media (max-width: 700px) {
+  .robot-projects .rp-row {grid-template-columns: minmax(0,1fr); gap: 16px}
+}
+.rp-dialog[open] {display: block}
+.rp-dialog .rp-bar,.rp-dialog .rp-jump {display: flex; align-items: center}
+.rp-dialog .rp-caption {margin: 0}
+.rp-dialog .rp-jump button {display:inline-flex; align-items:center; line-height: 1.6}
+.rp-dialog .rp-caption a {display: inline-block}
+.rp-dialog .rp-stage {background: #f5f7f9}
+.rp-dialog .rp-error {padding: 15px 20px}
+html:has(.rp-dialog[open]) {overflow: hidden}
+.rp-dialog:not([open]){display:none}
+.rp-dialog {
+  width:min(94vw,1000px);max-width:none;
+  max-height:94vh;max-height:94dvh;
+  padding:0; overflow:auto; overscroll-behavior:contain;
+  background:#fff; border:0;
+  border-radius:10px; box-shadow:0 20px 60px #071a3540;
+}
+.rp-dialog::backdrop {background:rgba(9,20,36,.72)}
+.rp-dialog .rp-bar {justify-content:space-between; padding:10px 14px 10px 20px;gap:12px}
+.rp-dialog h3 {font-size:18px; line-height:1.4;font-weight:650}
+.rp-dialog button {
+  font:inherit; font-size:15px; cursor:pointer;
+  background:transparent; border:none; border-radius:5px;
+  color:var(--rp-blue); padding:6px 10px;white-space:nowrap;
+}
+.rp-dialog button:hover {background:#ebf3fb}
+.rp-dialog .rp-close {font:26px/1 Arial; width:38px; height:38px; color:var(--rp-ink)}
+.rp-dialog img,.rp-dialog video {display:block; width:100%; max-height:64vh; max-height:64dvh; object-fit:contain}
+.rp-dialog video {background:#101820}
+.rp-dialog .rp-jump {padding:10px 12px 0; flex-wrap:wrap; column-gap:10px}
+.rp-jump time {font-variant-numeric:tabular-nums; margin-right:7px; font-weight:600}
+.rp-dialog .rp-caption {padding:13px 20px 18px; color:#374b61; font-size:15px}
+.rp-dialog .rp-caption a {margin-left:12px;white-space:nowrap}
+@media(max-width:600px){
+  .rp-dialog h3 {font-size:16px}
+  .rp-dialog .rp-caption {font-size:14px;padding:12px 14px}
+  .rp-dialog .rp-bar {padding:7px 8px 7px 14px}
+  .rp-dialog .rp-jump {padding:8px 8px 0;gap:3px}
+  .rp-dialog .rp-jump button {font-size:14px;padding:5px}
+}
+@media print {
+  .robot-projects .rp-row {break-inside:avoid}
+  .rp-actions,.rp-dialog {display:none}
+}
