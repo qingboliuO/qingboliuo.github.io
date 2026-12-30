@@ -2,14 +2,14 @@
   cover: rp-nero.jpg
   title: Bimanual Manipulation with Vision-Language-Action Models
   platform: AgileX NERO
-  tech: π0.5, LingBot-VLA, GR00T, ACT
-  text_en: I collect teleoperated demonstrations with synchronized overhead and wrist cameras to train, fine-tune and deploy multitask policies. In the flower-arranging demonstration,
-    the left arm positions the vase and the right arm inserts the white flowers, then the pink one.
+  tech: VLA, ACT
+  text_en: I train bimanual policies using teleoperated demonstrations of placing fruit in a basket and arranging flowers. The left arm positions the vase, then the right inserts
+    the white flowers followed by the pink one.
   caption: Two teleoperated demonstrations. The left arm places a banana in the basket (left). The right arm guides a pink flower into the vase (right).
   title_zh: 基于视觉语言动作模型的双臂协同操作
   platform_zh: 松灵 NERO
-  tech_zh: π0.5、LingBot-VLA、GR00T、ACT
-  text_zh: 我通过主从遥操作采集示范，用于多任务策略学习、模型微调与真机部署。插花时，左臂摆放花瓶，右臂依次插入白花和粉花。顶部和双腕相机同步记录全过程。
+  tech_zh: VLA、ACT
+  text_zh: 我通过主从遥操作采集水果入篮和插花示范，用于训练双臂操作策略。插花时，左臂摆放花瓶，右臂依次插入白花和粉花。
   caption_zh: 两项遥操作示教。左图为左臂将香蕉送入篮中，右图为右臂将粉花插入花瓶。
   media:
   - file: rp-nero-fruit.mp4
@@ -41,14 +41,14 @@
   cover: rp-h1.jpg
   title: Mobile Manipulation and Autonomous Task Execution
   platform: Zerith H1 Pro
-  tech: π0.5, SLAM, Nav2, behavior trees
-  text_en: I study how behavior trees coordinate navigation, object localization and grasping in a voice-guided delivery task. The robot must approach the table, adjust its
-    height, pick up a bottle and deliver it. The clips show pickup and release in separate recordings.
+  tech: VLA, SLAM, Nav2, behavior trees
+  text_en: I use behavior trees to coordinate navigation, object localization, and grasping in a voice-guided bottle delivery task. The pickup and release clips were recorded
+    separately.
   caption: The gripper closes on the bottle at the table (left) and lines it up with the bin (right). These are separate recordings. The second starts with the bottle in hand.
   title_zh: 面向复杂场景的移动操作与自主任务执行
   platform_zh: Zerith H1 Pro
-  tech_zh: π0.5、SLAM、Nav2、行为树
-  text_zh: 我研究如何用行为树协调导航、目标定位与抓取。任务目标是让机器人根据语音指令驶到桌边，调整机身高度，取走水瓶并送到指定位置。抓取和投放分两次录制。
+  tech_zh: VLA、SLAM、Nav2、行为树
+  text_zh: 我用行为树协调导航、定位和抓取，目标是让机器人按语音指令到桌边取水瓶并送到指定位置。抓取与投放分两次录制。
   caption_zh: 左图为桌边抓取，右图为对准桶口。两段实拍独立录制，投放片段从机器人已经持瓶时开始。
   media:
   - file: rp-h1-pick.mp4
@@ -74,13 +74,13 @@
   title: Whole-Body Motion Imitation and Control for Humanoid Robots
   platform: Unitree G1 EDU
   tech: SuperMimic, reinforcement learning, Sim-to-Real
-  text_en: I reproduced the open-source SuperMimic pipeline to retarget human dance motions to the G1 and deploy the policy trained in simulation. I focus on how the torso
-    and arms coordinate with the legs during sidesteps and single-leg support.
+  text_en: I reproduced the open-source SuperMimic pipeline on the G1. I retargeted human dance motions and deployed a policy trained in simulation to study balance during
+    sidesteps and single-leg support.
   caption: Three poses from the G1 dance reproduction, grouped by stance. Compare the torso and arms in a wide stance, on one foot and with the feet close together.
   title_zh: 人形机器人全身运动模仿与控制
   platform_zh: 宇树 G1 EDU
   tech_zh: SuperMimic、强化学习、Sim-to-Real
-  text_zh: 我复现了开源方案 SuperMimic，将人体舞蹈动作重定向到 G1，并把仿真中训练的策略部署到真机。重点观察侧步和单脚支撑时，躯干与双臂如何配合下肢保持平衡。
+  text_zh: 我在 G1 上复现了开源方案 SuperMimic，将人体舞蹈动作重定向到机器人，并将仿真训练的策略部署到真机，观察侧步和单脚支撑时的全身协调。
   caption_zh: G1 舞蹈动作复现。对照宽站距、单脚支撑和双脚靠拢时的躯干与手臂姿态。三张照片按姿态排列。
   media:
   - file: rp-g1-poses.jpg

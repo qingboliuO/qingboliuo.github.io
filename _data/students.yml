@@ -6,9 +6,9 @@
   platform_zh: 本科生大创项目
   tech: Path tracking, row changes
   tech_zh: 直行纠偏、转向换列
-  text_en: On tilted solar panels, a cleaning robot can drift downhill and leave strips uncleaned. We built a 3D simulation environment to study this problem. We plan to compare
-    vision-based and state-based policies on lateral drift and row-change success rates before testing them on the robot.
-  text_zh: 清洁机器人在倾斜的光伏板上行驶时容易侧滑，导致相邻两趟之间出现漏扫。我们已搭建三维仿真环境，计划比较视觉控制与状态控制两种策略的直行偏差和换列成功率，再开展实机验证。
+  text_en: A robot that slips sideways on tilted solar panels can leave strips uncleaned. We built a 3D simulator and plan to compare drift and row-change success rates for
+    vision-based and state-based policies before testing on hardware.
+  text_zh: 清洁机器人在倾斜的光伏板上容易侧滑、漏扫。我们已搭建三维仿真环境，计划比较视觉策略与状态反馈策略的直行偏差和换列成功率，再开展实机验证。
   caption: The tracked cleaning robot on the test rig (left) and a top view of the wheeled robot used in simulation (right).
   caption_zh: 左图为实验台架上的履带式清洁机器人，右图为仿真中轮式小车的俯视图。
   media:

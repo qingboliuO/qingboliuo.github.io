@@ -11,9 +11,8 @@ affiliation_zh: 中山大学
 university_url: https://www.sysu.edu.cn/
 byline: I am a first-year PhD student in the <a href="https://sai.sysu.edu.cn/" target="_blank" rel="noopener">School of Artificial Intelligence at Sun Yat-sen University</a>. My advisor is Associate Professor <a href="https://sai.sysu.edu.cn/teacher/233" target="_blank" rel="noopener">Yunxiao Shan</a>.
 byline_zh: 我是<a href="https://sai.sysu.edu.cn/" target="_blank" rel="noopener">中山大学人工智能学院</a>的一年级博士研究生，师从<a href="https://sai.sysu.edu.cn/teacher/233" target="_blank" rel="noopener">单云霄</a>副教授。
-intro: My research in <strong>embodied AI</strong> focuses on robotic manipulation and whole-body motion control for humanoid robots. I train and deploy vision–language–action (VLA) models, including π0.5, LingBot-VLA, and GR00T. I evaluate these models on real robots performing coordinated bimanual manipulation and mobile grasping tasks. I also explore how world–action models (WAMs) such as OpenWAM and robot-use agents (RUAs) can help robots plan tasks, predict actions, and generalize across complex
-  environments.
-intro_zh: 博士阶段，我的研究方向主要为<strong>具身智能（Embodied AI）</strong>，重点关注机器人操作与人形机器人全身运动控制。目前，我围绕视觉-语言-动作模型（VLA）开展研究，涉及 π0.5、LingBot-VLA 和 GR00T 等模型的训练与真机部署，并在双臂协同操作、移动抓取等任务中进行验证。同时，我也在探索以 OpenWAM 为代表的世界动作模型（WAM）以及机器人操作智能体（RUA），关注机器人在复杂环境中的任务规划、动作预测与泛化能力。
-bio: I am particularly interested in reinforcement learning for whole-body control (WBC) of humanoid robots, with an emphasis on human motion retargeting, motion imitation, and sim-to-real transfer. I hope to better understand how high-level task planning and low-level motion control can work together.
-bio_zh: 此外，我对基于强化学习的人形机器人全身控制（WBC）也有浓厚的兴趣，主要关注人体动作重定向、运动模仿以及仿真到现实（Sim-to-Real）的迁移，希望进一步探索高层任务决策与底层运动控制的协同机制。
+intro: My research focuses on <strong>embodied AI</strong>. I train and deploy vision–language–action (VLA) models for bimanual manipulation and mobile grasping on real robots. I explore how world–action models and robotic agents can support task planning and action prediction.
+intro_zh: 我的研究聚焦<strong>具身智能</strong>。我训练并部署视觉语言动作模型（VLA），在真机上开展双臂协同操作与移动抓取实验，同时探索世界动作模型和机器人操作智能体在任务规划与动作预测中的应用。
+bio: I also study whole-body control for humanoid robots, particularly motion retargeting, motion imitation via reinforcement learning, and sim-to-real transfer.
+bio_zh: 在人形机器人全身控制方面，我关注人体动作重定向、基于强化学习的运动模仿，以及控制策略从仿真到真机的迁移。
 email: liuqb6@mail2.sysu.edu.cn
