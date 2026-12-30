@@ -2,7 +2,7 @@
 
 [English](https://qingboliuo.github.io/?lang=en) · [中文](https://qingboliuo.github.io/?lang=zh)
 
-个人学术主页，收录论文、教育经历、机器人研究和本科生创新项目。网站使用 Jekyll，由 GitHub Pages 从 `main` 分支的根目录发布。
+个人学术主页，收录论文、机器人研究和本科生创新项目。网站使用 Jekyll，由 GitHub Pages 从 `main` 分支的根目录发布。
 
 ## 更新内容
 
@@ -10,9 +10,8 @@
 
 | 要更新的内容 | 文件 |
 | --- | --- |
-| 姓名、简介、学校与 GitHub | [_data/profile.yml](_data/profile.yml) |
+| 姓名、简介、学校、邮箱、ORCID 与 GitHub | [_data/profile.yml](_data/profile.yml) |
 | 论文、DOI 和 BibTeX | [_data/papers.yml](_data/papers.yml) |
-| 教育经历 | [_data/education.yml](_data/education.yml) |
 | 科研项目 | [_data/projects.yml](_data/projects.yml) |
 | 学生项目 | [_data/students.yml](_data/students.yml) |
 | 导航 | [_data/navigation.yml](_data/navigation.yml) |
