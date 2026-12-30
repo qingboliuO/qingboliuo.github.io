@@ -1,16 +1,97 @@
-- art: arms
-  title: Bimanual manipulation with vision–language–action models
-  title_zh: 基于视觉语言动作模型的双臂操作
-  text_en: I use a pair of AgileX NERO arms and three camera views to study how policies pick up fruit and arrange flowers. I record demonstrations through leader–follower
-    teleoperation and evaluate the learned actions on the same hardware.
-  text_zh: 在松灵 NERO 双臂平台上，我用顶部相机和两台腕部相机记录操作过程。通过主从示教采集轨迹，训练操作策略，再用水果入篮和插花任务检验机械臂的抓取与放置表现。
-- art: mobile
-  title: Mobile manipulation for object retrieval
-  title_zh: 移动机器人导航与抓取
-  text_en: A wheeled robot navigates to a table, adjusts its height, picks up a bottle and carries it to a bin. This task links map-based navigation with a π0.5 policy that
-    uses head and wrist cameras for the grasp.
-  text_zh: 轮式机器人先导航到桌前，调整机身高度，再根据头部与腕部相机的画面抓取水瓶，最后把水瓶送到垃圾桶。任务将地图导航和 π0.5 抓取策略串联起来。
-- art: quad
+- id: nero
+  cover: rp-nero.jpg
+  title: Bimanual Manipulation with Vision-Language-Action Models
+  platform: AgileX NERO
+  tech: π0.5, LingBot-VLA, GR00T, ACT
+  text_en: I collect teleoperated demonstrations with synchronized overhead and wrist cameras to train, fine-tune and deploy multitask policies. In the flower-arranging demonstration,
+    the left arm positions the vase and the right arm inserts the white flowers, then the pink one.
+  caption: Two teleoperated demonstrations. The left arm places a banana in the basket (left). The right arm guides a pink flower into the vase (right).
+  title_zh: 基于视觉语言动作模型的双臂协同操作
+  platform_zh: 松灵 NERO
+  tech_zh: π0.5、LingBot-VLA、GR00T、ACT
+  text_zh: 我通过主从遥操作采集示范，用于多任务策略学习、模型微调与真机部署。插花时，左臂摆放花瓶，右臂依次插入白花和粉花。顶部和双腕相机同步记录全过程。
+  caption_zh: 两项遥操作示教。左图为左臂将香蕉送入篮中，右图为右臂将粉花插入花瓶。
+  media:
+  - file: rp-nero-fruit.mp4
+    icon: play
+    label: Fruit basket
+    label_zh: 水果入篮
+    caption: In this teleoperated demonstration, the left arm places the banana in the basket. The right arm adds the watermelon slice and persimmon. The overhead view is on
+      the left, with synchronized left and right wrist views at top and bottom right.
+    caption_zh: 遥操作示教中，左臂先放入香蕉，右臂再放入西瓜和柿子。左侧为顶部视角，右上和右下分别为左腕与右腕的同步画面。
+    marks: 6|Banana~23|Watermelon~32|Persimmon
+    marks_zh: 6|香蕉~23|西瓜~32|柿子
+  - file: rp-nero-flowers.mp4
+    icon: play
+    label: Flowers
+    label_zh: 双臂插花
+    caption: In this teleoperated demonstration, the left arm repositions the vase and moves away. The right arm inserts the flowers in two passes. The overhead view is on
+      the left, with left and right wrist views at top and bottom right.
+    caption_zh: 遥操作示教中，左臂移动花瓶后退出，右臂分两次将花插入瓶中。左侧为顶部视角，右上为左腕，右下为右腕。
+    marks: 5|Vase~17|White~27|Pink
+    marks_zh: 5|移动花瓶~17|插入白花~27|插入粉花
+  - file: rp-nero-views.jpg
+    icon: photo
+    label: Camera views
+    label_zh: 同步视角
+    caption: Each column pairs the overhead view with the active wrist camera. From left to right, the left gripper closes on the banana (9.67 s), the right grasps the watermelon
+      (26.83 s), then places the persimmon in the basket (36.83 s).
+    caption_zh: 每列对应同一时刻。上排为顶部相机，下排依次为左腕、右腕、右腕相机。抓取香蕉、西瓜和放入柿子的画面分别取自 9.67 秒、26.83 秒和 36.83 秒。
+- id: h1
+  cover: rp-h1.jpg
+  title: Mobile Manipulation and Autonomous Task Execution
+  platform: Zerith H1 Pro
+  tech: π0.5, SLAM, Nav2, behavior trees
+  text_en: I study how behavior trees coordinate navigation, object localization and grasping in a voice-guided delivery task. The robot must approach the table, adjust its
+    height, pick up a bottle and deliver it. The clips show pickup and release in separate recordings.
+  caption: The gripper closes on the bottle at the table (left) and lines it up with the bin (right). These are separate recordings. The second starts with the bottle in hand.
+  title_zh: 面向复杂场景的移动操作与自主任务执行
+  platform_zh: Zerith H1 Pro
+  tech_zh: π0.5、SLAM、Nav2、行为树
+  text_zh: 我研究如何用行为树协调导航、目标定位与抓取。任务目标是让机器人根据语音指令驶到桌边，调整机身高度，取走水瓶并送到指定位置。抓取和投放分两次录制。
+  caption_zh: 左图为桌边抓取，右图为对准桶口。两段实拍独立录制，投放片段从机器人已经持瓶时开始。
+  media:
+  - file: rp-h1-pick.mp4
+    icon: play
+    label: Pickup
+    label_zh: 桌边抓瓶
+    caption: Side view of the left gripper approaching the bottle, closing around it and lifting it from the table.
+    caption_zh: 侧面实拍。左侧夹爪靠近瓶身，收紧后将水瓶从桌边提起。
+  - file: rp-h1-drop.mp4
+    icon: play
+    label: Release
+    label_zh: 投瓶入桶
+    caption: This separate recording starts with the bottle in hand. The arm moves it above the bin and the gripper opens to release it.
+    caption_zh: 这段独立实拍从持瓶状态开始。手臂向桶口移动，夹爪松开，水瓶落入桶内。
+  - file: rp-h1-head.jpg
+    icon: photo
+    label: Head camera
+    label_zh: 头部视角
+    caption: Two separate demonstrations from the head camera. The bottle has just cleared the table (left). The gripper holds it above the bin before release (right).
+    caption_zh: 头部相机记录的两次独立示教。左图中水瓶刚离开桌面，右图中夹爪仍握着水瓶，准备在桶口上方松开。
+- id: g1
+  cover: rp-g1.jpg
+  title: Whole-Body Motion Imitation and Control for Humanoid Robots
+  platform: Unitree G1 EDU
+  tech: SuperMimic, reinforcement learning, Sim-to-Real
+  text_en: I reproduced the open-source SuperMimic pipeline to retarget human dance motions to the G1 and deploy the policy trained in simulation. I focus on how the torso
+    and arms coordinate with the legs during sidesteps and single-leg support.
+  caption: Three poses from the G1 dance reproduction, grouped by stance. Compare the torso and arms in a wide stance, on one foot and with the feet close together.
+  title_zh: 人形机器人全身运动模仿与控制
+  platform_zh: 宇树 G1 EDU
+  tech_zh: SuperMimic、强化学习、Sim-to-Real
+  text_zh: 我复现了开源方案 SuperMimic，将人体舞蹈动作重定向到 G1，并把仿真中训练的策略部署到真机。重点观察侧步和单脚支撑时，躯干与双臂如何配合下肢保持平衡。
+  caption_zh: G1 舞蹈动作复现。对照宽站距、单脚支撑和双脚靠拢时的躯干与手臂姿态。三张照片按姿态排列。
+  media:
+  - file: rp-g1-poses.jpg
+    icon: photo
+    label: View six poses
+    label_zh: 查看六种真机姿态
+    caption: The top row compares stance width and torso lean. The bottom row shows outstretched arms, single-leg support and a crossed step. The photos are grouped by pose,
+      without implying a time sequence.
+    caption_zh: 上排对比双脚间距和躯干倾角，下排对比双臂展开、单脚支撑与交叉步。照片按姿态分组，未按时间排序。
+- hidden: true
+  art: quad
   title: Quadruped inspection and 3D mapping
   title_zh: 四足机器人环绕巡检与三维建图
   text_en: On the Unitree A2, I study how to plan a path around large objects while collecting LiDAR scans. The route must keep the object in view and leave the robot enough
