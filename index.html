@@ -12,11 +12,16 @@ permalink: /
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/monogram.svg">
   <link rel="stylesheet" href="assets/homepage.css?v=2980fe60c9">
+  <link rel="stylesheet" href="assets/projects.css">
   <script src="assets/homepage.js" defer></script>
+  <script src="assets/project-viewer.js" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
   <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+  <symbol id="rp-zoom" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+  <symbol id="rp-play" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M10 8.25 16 12l-6 3.75Z" fill="currentColor" stroke-width="1.1"/></symbol>
+  <symbol id="rp-photo" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="2.6"/><circle cx="8.5" cy="10" r="1.45"/><path d="m5 19 5-5 2.3 2.1 4.3-5 4.4 4.4"/></symbol>
   <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
   <symbol id="student" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2q0-5 7-5t7 5v2M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol>
   <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
@@ -102,17 +107,51 @@ permalink: /
       {% endfor %}
     </section>
     
-    <section id="projects" class="card">
-      <h2><svg aria-hidden="true"><use href="#box"/></svg><span lang="en">Research Projects</span><span lang="zh-CN">科研项目</span></h2>
-      {% for project in site.data.projects %}
-      <article class="proj item">
-        <img src="assets/{{ project.art }}.svg" width="360" height="234" alt="" loading="lazy">
-        <div>
-          <div lang="en"><h3>{{ project.title | escape }}</h3><p>{{ project.text_en | escape }}</p></div>
-          <div lang="zh-CN"><h3>{{ project.title_zh | escape }}</h3><p>{{ project.text_zh | escape }}</p></div>
-        </div>
-      </article>
-      {% endfor %}
+    <section id="projects" class="card" aria-labelledby="projects-heading">
+      <h2 id="projects-heading"><svg aria-hidden="true"><use href="#box"/></svg><span lang="en">Research Projects</span><span lang="zh-CN">科研项目</span></h2>
+      <div class="robot-projects">
+        {% for project in site.data.projects %}
+        {% unless project.hidden %}
+        {% if project.cover %}
+        <article class="rp-row" id="project-{{ project.id | escape }}">
+          <a class="rp-photo" href="assets/{{ project.cover | escape }}" data-caption="{{ project.caption | escape }}" data-caption-zh="{{ project.caption_zh | escape }}">
+            <img src="assets/{{ project.cover | escape }}" alt="{{ project.caption | escape }}" width="1280" height="720" loading="lazy" decoding="async">
+            <svg class="rp-icon" aria-hidden="true"><use href="#rp-zoom"/></svg>
+          </a>
+          <div class="rp-text">
+            <div lang="en">
+              <h3>{{ project.title | escape }}</h3>
+              <div class="rp-tech"><strong>{{ project.platform | escape }}</strong><span>{{ project.tech | escape }}</span></div>
+              <p>{{ project.text_en | escape }}</p>
+            </div>
+            <div lang="zh-CN">
+              <h3>{{ project.title_zh | escape }}</h3>
+              <div class="rp-tech"><strong>{{ project.platform_zh | escape }}</strong><span>{{ project.tech_zh | escape }}</span></div>
+              <p>{{ project.text_zh | escape }}</p>
+            </div>
+            <div class="rp-actions">
+              {% for media in project.media %}
+              <a href="assets/{{ media.file | escape }}" data-caption="{{ media.caption | escape }}" data-caption-zh="{{ media.caption_zh | escape }}"
+                 data-marks="{{ media.marks | escape }}" data-marks-zh="{{ media.marks_zh | escape }}">
+                <svg class="rp-icon" aria-hidden="true"><use href="#rp-{{ media.icon | escape }}"/></svg>
+                <span lang="en">{{ media.label | escape }}</span><span lang="zh-CN">{{ media.label_zh | escape }}</span>
+              </a>
+              {% endfor %}
+            </div>
+          </div>
+        </article>
+        {% else %}
+        <article class="proj item">
+          <img src="assets/{{ project.art }}.svg" width="360" height="234" alt="" loading="lazy">
+          <div>
+            <div lang="en"><h3>{{ project.title | escape }}</h3><p>{{ project.text_en | escape }}</p></div>
+            <div lang="zh-CN"><h3>{{ project.title_zh | escape }}</h3><p>{{ project.text_zh | escape }}</p></div>
+          </div>
+        </article>
+        {% endif %}
+        {% endunless %}
+        {% endfor %}
+      </div>
     </section>
     <section id="students" class="card">
       <h2><svg aria-hidden="true"><use href="#student"/></svg><span lang="en">Student Projects</span><span lang="zh-CN">学生项目</span></h2>
