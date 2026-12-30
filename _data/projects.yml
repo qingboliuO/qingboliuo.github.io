@@ -1,0 +1,18 @@
+- art: arms
+  title: Bimanual manipulation with vision–language–action models
+  title_zh: 基于视觉语言动作模型的双臂操作
+  text_en: I use a pair of AgileX NERO arms and three camera views to study how policies pick up fruit and arrange flowers. I record demonstrations through leader–follower
+    teleoperation and evaluate the learned actions on the same hardware.
+  text_zh: 在松灵 NERO 双臂平台上，我用顶部相机和两台腕部相机记录操作过程。通过主从示教采集轨迹，训练操作策略，再用水果入篮和插花任务检验机械臂的抓取与放置表现。
+- art: mobile
+  title: Mobile manipulation for object retrieval
+  title_zh: 移动机器人导航与抓取
+  text_en: A wheeled robot navigates to a table, adjusts its height, picks up a bottle and carries it to a bin. This task links map-based navigation with a π0.5 policy that
+    uses head and wrist cameras for the grasp.
+  text_zh: 轮式机器人先导航到桌前，调整机身高度，再根据头部与腕部相机的画面抓取水瓶，最后把水瓶送到垃圾桶。任务将地图导航和 π0.5 抓取策略串联起来。
+- art: quad
+  title: Quadruped inspection and 3D mapping
+  title_zh: 四足机器人环绕巡检与三维建图
+  text_en: On the Unitree A2, I study how to plan a path around large objects while collecting LiDAR scans. The route must keep the object in view and leave the robot enough
+    room to turn.
+  text_zh: 在宇树 A2 上研究大型目标的环绕巡检。机器人一边沿目标外围移动，一边记录激光雷达点云，用于重建目标的三维形状。规划时需要兼顾观测覆盖和转向空间。

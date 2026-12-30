@@ -1,0 +1,12 @@
+- art: solar
+  title: Solar panel cleaning robot
+  title_zh: 光伏清洁移动机器人
+  text_en: How can a cleaning robot follow a panel seam as the slope and surface friction change? This project explores steering corrections using a forward-facing camera and
+    inertial measurements.
+  text_zh: 光伏板的坡度和表面摩擦发生变化时，清洁小车容易跑偏。项目结合前置相机观察到的板缝和惯性传感器测到的航向，研究如何让小车沿板缝稳定直行。
+- art: terrain
+  title: Direction-aware path planning on uneven terrain
+  title_zh: 考虑行驶方向的起伏地形可通行性评估与路径规划
+  text_en: A slope that a robot can climb head-on may be difficult to traverse sideways. This project studies how the direction of travel changes the cost of crossing uneven
+    ground and how to use that cost in route planning.
+  text_zh: 同一段斜坡，正面爬升和横向通过对车体稳定性的影响不同。项目研究如何将行驶方向纳入地形可通行性评估，并据此选择行驶路线。

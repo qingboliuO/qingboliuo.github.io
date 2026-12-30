@@ -1,0 +1,15 @@
+- title: Graph contrastive learning with positional embeddings for predicting influenza antigenicity
+  venue: Information Sciences
+  year: 2026
+  volume: 733
+  article: 122955
+  doi: 10.1016/j.ins.2025.122955
+  key: Liu2026Graph
+  cover: assets/graph.svg
+  authors_bib: Liu, Qingbo and Xia, Yuanling and Guo, Yanbu and Li, Weihua
+  coauthors: Yuanling Xia, Yanbu Guo, Weihua Li
+  blurb: How much does a node’s position in a graph tell us about it? This paper explores that question in a study of antigenic differences between influenza strains.
+  blurb_zh: 一个节点在图中所处的位置，能为预测提供哪些信息？这篇论文以流感病毒株之间的抗原差异为研究对象，探讨了这个问题。
+  summary: This paper grew out of my master’s research at Yunnan University. We studied graph representations for predicting influenza antigenicity, focusing on what a node’s
+    position in the wider graph tells us beyond its immediate neighbors.
+  summary_zh: 这项工作完成于我在云南大学攻读硕士学位期间。我们研究了图表示学习在流感抗原性预测中的应用，关注节点在整张图中的位置能否补充局部邻域所提供的信息。
