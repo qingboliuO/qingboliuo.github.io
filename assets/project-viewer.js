@@ -76,7 +76,7 @@
     if (!link || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
     const zh = isChinese();
     const lang = zh ? "zh-CN" : "en";
-    const robot = link.closest(".rp-row").querySelector('[lang="' + lang + '"] .rp-tech strong');
+    const robot = link.closest(".rp-row").querySelector('.rp-text > div[lang="' + lang + '"] .rp-tech strong');
     const cover = link.classList.contains("rp-photo");
     const label = cover ? (zh ? "项目实拍" : "Project photos") : link.querySelector('[lang="' + lang + '"]').textContent.trim();
     const video = link.pathname.endsWith(".mp4") || link.href.startsWith("data:video/");
