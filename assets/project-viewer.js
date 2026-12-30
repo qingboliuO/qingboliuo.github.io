@@ -1,7 +1,7 @@
 (() => {
   "use strict";
-  const root = document.querySelector(".robot-projects");
-  if (!root) return;
+  const root = document.querySelector(".content");
+  if (!root || !root.querySelector(".robot-projects")) return;
   const isChinese = () => document.documentElement.lang === "zh-CN";
   function labelCovers() {
     for (const link of root.querySelectorAll(".rp-photo")) {
@@ -70,9 +70,9 @@
     if (jump.childElementCount) stage.append(jump);
   }
 
-  for (const a of root.querySelectorAll("a[data-caption]")) a.setAttribute("aria-haspopup", "dialog");
+  for (const a of root.querySelectorAll(".rp-row a[data-caption]")) a.setAttribute("aria-haspopup", "dialog");
   root.addEventListener("click", e => {
-    const link = e.target.closest("a[data-caption]");
+    const link = e.target.closest(".rp-row a[data-caption]");
     if (!link || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || e.button !== 0) return;
     const zh = isChinese();
     const lang = zh ? "zh-CN" : "en";
