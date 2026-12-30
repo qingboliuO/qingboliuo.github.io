@@ -9,10 +9,10 @@ position_zh: 人工智能专业博士生
 affiliation: Sun Yat-sen University
 affiliation_zh: 中山大学
 university_url: https://www.sysu.edu.cn/
-byline: I am a first-year PhD student in the <a href="https://sai.sysu.edu.cn/" target="_blank" rel="noopener">School of Artificial Intelligence at Sun Yat-sen University</a>. My advisor is Associate Professor <a href="https://sai.sysu.edu.cn/teacher/233" target="_blank" rel="noopener">Yunxiao Shan</a>.
-byline_zh: 我是<a href="https://sai.sysu.edu.cn/" target="_blank" rel="noopener">中山大学人工智能学院</a>的一年级博士研究生，师从<a href="https://sai.sysu.edu.cn/teacher/233" target="_blank" rel="noopener">单云霄</a>副教授。
-intro: My research focuses on <strong>embodied AI</strong>. I train and deploy vision–language–action (VLA) models for bimanual manipulation and mobile grasping on real robots. I explore how world–action models and robotic agents can support task planning and action prediction.
-intro_zh: 我的研究聚焦<strong>具身智能</strong>。我训练并部署视觉语言动作模型（VLA），在真机上开展双臂协同操作与移动抓取实验，同时探索世界动作模型和机器人操作智能体在任务规划与动作预测中的应用。
-bio: I also study whole-body control for humanoid robots, particularly motion retargeting, motion imitation via reinforcement learning, and sim-to-real transfer.
-bio_zh: 在人形机器人全身控制方面，我关注人体动作重定向、基于强化学习的运动模仿，以及控制策略从仿真到真机的迁移。
+byline: I am a first-year PhD student in the <a href="https://sai.sysu.edu.cn/" target="_blank" rel="noopener">School of Artificial Intelligence at Sun Yat-sen University</a>, advised by Associate Professor <a href="https://sai.sysu.edu.cn/teacher/233" target="_blank" rel="noopener">Yunxiao Shan</a>. My research in <strong>embodied AI</strong> focuses on robotic manipulation and whole-body control for humanoid robots.
+byline_zh: 我是<a href="https://sai.sysu.edu.cn/" target="_blank" rel="noopener">中山大学人工智能学院</a>的一年级博士研究生，师从<a href="https://sai.sysu.edu.cn/teacher/233" target="_blank" rel="noopener">单云霄</a>副教授。我的研究方向是<strong>具身智能</strong>，重点关注机器人操作与人形机器人全身控制。
+intro: I collect teleoperated demonstrations from multiple camera views to train and fine-tune vision–language–action (VLA) models. I evaluate these models on real robots performing bimanual manipulation and mobile grasping tasks. I also explore how world–action models (WAMs) and robot-use agents (RUAs) can help robots anticipate the effects of their actions in new settings and revise their plans in response to feedback.
+intro_zh: 我通过主从遥操作采集多视角示范数据，训练和微调视觉语言动作模型（VLA），并在真机上开展双臂协同操作与移动抓取实验。我也在探索世界动作模型（WAM）和机器人操作智能体（RUA），关注机器人在新场景中如何预测动作对环境的影响，并根据执行反馈调整计划。
+bio: For whole-body control (WBC), I reproduced a reinforcement learning approach to motion imitation on the Unitree G1. I retargeted human dance movements to the robot and deployed a policy trained in simulation. I am interested in how high-level planning and low-level control can work together to keep a humanoid balanced as it moves and grasps objects.
+bio_zh: 在人形机器人全身控制（WBC）方面，我在宇树 G1 上复现了基于强化学习的运动模仿方法，将人体舞蹈动作重定向到机器人，并把仿真中训练的控制策略部署到真机。下一步，我希望研究如何协调高层任务规划与底层运动控制，让机器人在移动和抓取物体时保持动态平衡。
 email: liuqb6@mail2.sysu.edu.cn
