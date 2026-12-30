@@ -1,39 +1,147 @@
 ---
-layout: default
-title : Homepage
-navbar_title: Home
+layout: null
+permalink: /
 ---
-
-<div class="row">
-    <div class="col-lg-3 col-md-4">
-        {% include widgets/profile_card_mini.html %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ site.data.profile.primary_name | escape }} · {{ site.data.profile.secondary_name | escape }} | Robotics</title>
+  <meta name="description" content="Qingbo Liu, PhD student at Sun Yat-sen University. Robot learning, bimanual manipulation and mobile robotics. 刘青博，中山大学。">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="assets/monogram.svg">
+  <link rel="stylesheet" href="assets/homepage.css">
+  <script src="assets/homepage.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+  <symbol id="study" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></symbol>
+  <symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5"/></symbol>
+  <symbol id="student" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2q0-5 7-5t7 5v2M16 4a4 4 0 0 1 0 8m2 3q4 1 4 6"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="film" viewBox="0 0 24 24"><rect x="2" y="5" width="14" height="14" rx="2"/><path d="m16 10 6-4v12l-6-4"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.11.79-.25.79-.56v-2.13c-3.21.69-3.89-1.36-3.89-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.7.08-.7 1.16.08 1.78 1.19 1.78 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.48.11-3.07 0 0 .98-.31 3.17 1.18a10.99 10.99 0 0 1 5.78 0c2.19-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.07.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.41-5.27 5.7.42.36.78 1.07.78 2.16v3.23c0 .31.21.68.79.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+</svg>
+<div id="home"></div>
+<header class="navbar">
+  <div class="container top-row">
+    <a class="brand" href="#home"><span lang="en">{{ site.data.profile.navbar_name }}</span><span lang="zh-CN">{{ site.data.profile.secondary_name }}</span></a>
+    <nav id="menu" aria-label="Navigation">
+      {% for nav in site.data.navigation %}
+      <a href="#{{ nav.id }}"><span lang="en">{{ nav.en }}</span><span lang="zh-CN">{{ nav.zh }}</span></a>
+      {% endfor %}
+    </nav>
+    <button type="button" id="language"><span class="to-zh">中文</span><span class="to-en">English</span></button>
+    <button type="button" id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+</header>
+<main class="container row">
+  <aside class="col-lg-3">
+    <div class="card profile">
+      <img alt="Qingbo Liu" class="portrait" src="{{ site.data.profile.portrait_url }}" width="971" height="1619">
+      <div class="profile-text">
+        <h1><span lang="en">{{ site.data.profile.primary_name }}</span><span lang="zh-CN">{{ site.data.profile.secondary_name }}</span></h1>
+        <p class="second-name"><span lang="en">{{ site.data.profile.secondary_name }}</span><span lang="zh-CN">{{ site.data.profile.primary_name }}</span></p>
+        <p class="position"><span lang="en">{{ site.data.profile.position }}</span><span lang="zh-CN">{{ site.data.profile.position_zh }}</span></p>
+        <a class="school" href="{{ site.data.profile.university_url }}" target="_blank" rel="noopener"><span lang="en">{{ site.data.profile.affiliation }}</span><span lang="zh-CN">{{ site.data.profile.affiliation_zh }}</span></a>
+        <a class="email" href="mailto:{{ site.data.profile.email }}">{{ site.data.profile.email }}</a>
+        <div class="social"><a href="https://github.com/{{ site.data.profile.github }}" rel="noopener" target="_blank" aria-label="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a><a href="mailto:{{ site.data.profile.email }}" aria-label="Email" title="Email"><svg aria-hidden="true"><use href="#mail"/></svg></a></div>
+      </div>
     </div>
-    <div class="col-lg-9 col-md-8">
-
-        {% include widgets/profile_card_bio_only.html %}
-
-        <!-- Debugging widgets -->
-        {% include widgets/debug_repo_name.html %}
-        {% include widgets/debug_url.html %}
-
-        {% if site.data.display.homepage.show_experience %}
-            {% include widgets/experience_card.html %}
-        {% endif %}
-
-        {% if site.data.display.homepage.show_news %}
-        {% assign count_news = site.news | size %}
-        {% if count_news > 0 %}
-        {% include widgets/news_card.html limit=site.data.display.homepage.num_news %}
-        {% endif %}
-        {% endif %}
-
-        {% if site.data.display.homepage.show_selected_publications %}
-        {% assign pubs = site.publications | sort: "date" | reverse | where: "selected", true %}
-        {%
-        include widgets/publication_card.html
-        publications=pubs
-        title='<i class="fas fa-star"></i> Selected Publications'
-        %}
-        {% endif %}
-    </div>
-</div>
+  </aside>
+  <div class="col-lg-9 content">
+    <section class="card intro" aria-labelledby="about">
+      <h2 id="about"><span lang="en">About Me</span><span lang="zh-CN">个人简介</span></h2>
+      <div lang="en">
+        <p>I’m <strong>{{ site.data.profile.primary_name }}</strong>, a PhD student in Artificial Intelligence at <a href="{{ site.data.profile.university_url }}">{{ site.data.profile.affiliation }}</a>.</p>
+        <p>{{ site.data.profile.intro }} {{ site.data.profile.bio }}</p>
+      </div>
+      <div lang="zh-CN">
+        <p>我是<strong>{{ site.data.profile.secondary_name }}</strong>，目前在<a href="{{ site.data.profile.university_url }}">{{ site.data.profile.affiliation_zh }}</a>攻读人工智能专业博士学位。</p>
+        <p>{{ site.data.profile.intro_zh }}{{ site.data.profile.bio_zh }}</p>
+      </div>
+    </section>
+    <section id="publications" class="card">
+      <h2><svg aria-hidden="true"><use href="#book"/></svg><span lang="en">Research Papers</span><span lang="zh-CN">发表论文</span></h2>
+      {% for paper in site.data.papers %}
+      <article class="paper item">
+        <img src="{{ paper.cover }}" width="480" height="312" alt="">
+        <div>
+          <h3><a target="_blank" rel="noopener" href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3>
+          <p class="paper-state"><span lang="en">Published</span><span lang="zh-CN">已发表</span></p>
+          <p class="paper-intro" lang="en">{{ paper.blurb | escape }}</p>
+          <p class="paper-intro" lang="zh-CN">{{ paper.blurb_zh | escape }}</p>
+          <p><strong>{{ site.data.profile.primary_name }}</strong>, {{ paper.coauthors | escape }}</p>
+          <p class="venue"><i>{{ paper.venue }}</i>, {{ paper.volume }}, {{ paper.article }} ({{ paper.year }})</p>
+          <div class="links">
+            <a href="https://doi.org/{{ paper.doi }}" target="_blank" rel="noopener">DOI<svg aria-hidden="true"><use href="#external"/></svg></a>
+            <button type="button" class="abstract" data-key="{{ paper.key }}" aria-haspopup="dialog"><span lang="en">Summary</span><span lang="zh-CN">简介</span></button>
+            <button type="button" class="citation" data-key="{{ paper.key }}" aria-haspopup="dialog">BibTeX</button>
+          </div>
+          <template id="summary-{{ paper.key }}"><h3>{{ paper.title | escape }}</h3><p lang="en">{{ paper.summary | escape }}</p><p lang="zh-CN">{{ paper.summary_zh | escape }}</p></template>
+          <template id="{{ paper.key }}">@article{ {{ paper.key }},
+  title = { {{ paper.title | escape }} },
+  author = { {{ paper.authors_bib | escape }} },
+  journal = { {{ paper.venue }} },
+  volume = { {{ paper.volume }} },
+  pages = { {{ paper.article }} },
+  year = { {{ paper.year }} },
+  doi = { {{ paper.doi }} }
+}</template>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+    
+    <section id="projects" class="card">
+      <h2><svg aria-hidden="true"><use href="#box"/></svg><span lang="en">Research Projects</span><span lang="zh-CN">科研项目</span></h2>
+      {% for project in site.data.projects %}
+      <article class="proj item">
+        <img src="assets/{{ project.art }}.svg" width="360" height="234" alt="" loading="lazy">
+        <div>
+          <div lang="en"><h3>{{ project.title | escape }}</h3><p>{{ project.text_en | escape }}</p></div>
+          <div lang="zh-CN"><h3>{{ project.title_zh | escape }}</h3><p>{{ project.text_zh | escape }}</p></div>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+    <section id="students" class="card">
+      <h2><svg aria-hidden="true"><use href="#student"/></svg><span lang="en">Student Projects</span><span lang="zh-CN">学生项目</span></h2>
+      {% for project in site.data.students %}
+      <article class="proj item">
+        <img src="assets/{{ project.art }}.svg" width="360" height="234" alt="" loading="lazy">
+        <div>
+          <div lang="en"><h3>{{ project.title | escape }}</h3><p>{{ project.text_en | escape }}</p></div>
+          <div lang="zh-CN"><h3>{{ project.title_zh | escape }}</h3><p>{{ project.text_zh | escape }}</p></div>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+    <section id="education" class="card">
+      <h2><svg aria-hidden="true"><use href="#study"/></svg><span lang="en">Education</span><span lang="zh-CN">教育经历</span></h2>
+      {% for edu in site.data.education %}
+      <div class="degree item">
+        <div lang="en"><h3>{{ edu.en }}</h3><p>{{ edu.degree }}</p></div>
+        <div lang="zh-CN"><h3>{{ edu.zh }}</h3><p>{{ edu.degree_zh }}</p></div>
+        <div class="date"><span lang="en">{{ edu.date_en }}</span><span lang="zh-CN">{{ edu.date_zh }}</span></div>
+      </div>
+      {% endfor %}
+    </section>
+    
+  </div>
+</main>
+<footer class="container"><a href="#home">↑ <span lang="en">Back to top</span><span lang="zh-CN">返回顶部</span></a><a href="https://github.com/luost26/academic-homepage" target="_blank" rel="noopener">academic-homepage</a></footer>
+<dialog id="summary" aria-labelledby="summary-title">
+  <div class="modal-header"><strong id="summary-title"><span lang="en">Paper summary</span><span lang="zh-CN">论文简介</span></strong><button class="dismiss" type="button" aria-label="Close">×</button></div>
+  <div class="summary-body"></div>
+</dialog>
+<dialog id="bib" aria-labelledby="bib-title">
+  <div class="modal-header"><strong id="bib-title">BibTeX</strong><button id="close" type="button" aria-label="Close">×</button></div>
+  <pre id="bib-entry"></pre>
+  <div class="modal-footer"><a id="download"><span lang="en">Download .bib</span><span lang="zh-CN">下载 .bib</span></a><button id="copy" type="button"><span lang="en">Copy</span><span lang="zh-CN">复制</span></button><span id="feedback" role="status"></span></div>
+</dialog>
+</body>
+</html>
