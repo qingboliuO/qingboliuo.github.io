@@ -1,12 +1,34 @@
-- art: solar
-  title: Solar panel cleaning robot
-  title_zh: 光伏清洁移动机器人
-  text_en: How can a cleaning robot follow a panel seam as the slope and surface friction change? This project explores steering corrections using a forward-facing camera and
-    inertial measurements.
-  text_zh: 光伏板的坡度和表面摩擦发生变化时，清洁小车容易跑偏。项目结合前置相机观察到的板缝和惯性传感器测到的航向，研究如何让小车沿板缝稳定直行。
-- art: terrain
-  title: Direction-aware path planning on uneven terrain
-  title_zh: 考虑行驶方向的起伏地形可通行性评估与路径规划
-  text_en: A slope that a robot can climb head-on may be difficult to traverse sideways. This project studies how the direction of travel changes the cost of crossing uneven
-    ground and how to use that cost in route planning.
-  text_zh: 同一段斜坡，正面爬升和横向通过对车体稳定性的影响不同。项目研究如何将行驶方向纳入地形可通行性评估，并据此选择行驶路线。
+- id: solar
+  cover: rp-solar.jpg
+  title: End-to-End Reinforcement Learning for Motion Control of Solar Panel Cleaning Robots
+  title_zh: 基于端到端强化学习的光伏清洁机器人运动控制
+  platform: Undergraduate Innovation Project
+  platform_zh: 本科生大创项目
+  tech: Path tracking, row changes
+  tech_zh: 直行纠偏、转向换列
+  text_en: On tilted solar panels, a cleaning robot can drift downhill and leave strips uncleaned. We built a 3D simulation environment to study this problem. We plan to compare
+    vision-based and state-based policies on lateral drift and row-change success rates before testing them on the robot.
+  text_zh: 清洁机器人在倾斜的光伏板上行驶时容易侧滑，导致相邻两趟之间出现漏扫。我们已搭建三维仿真环境，计划比较视觉控制与状态控制两种策略的直行偏差和换列成功率，再开展实机验证。
+  caption: The tracked cleaning robot on the test rig (left) and a top view of the wheeled robot used in simulation (right).
+  caption_zh: 左图为实验台架上的履带式清洁机器人，右图为仿真中轮式小车的俯视图。
+  media:
+  - file: rp-solar-lab.jpg
+    icon: photo
+    label: Test rig and robot
+    label_zh: 台架与实机
+    caption: The tilted solar panel test rig (left) and the tracked robot with cleaning rollers at the front and rear (right).
+    caption_zh: 左图为倾斜光伏板实验台架，右图为履带式清洁机器人，车身前后各装有一根清扫滚筒。
+  - file: rp-solar-sim.jpg
+    icon: photo
+    label: 3D simulation
+    label_zh: 三维仿真环境
+    caption: The 3D simulation environment includes an inclined solar array and a wheeled robot. Planned tests will vary panel tilt and surface friction to measure lateral
+      drift.
+    caption_zh: 已搭建的三维仿真环境包含倾斜的光伏阵列和轮式小车。后续将改变板面倾角与摩擦系数，测量小车的侧向偏移。
+  - file: rp-solar-route.jpg
+    icon: photo
+    label: Camera and path
+    label_zh: 机载视觉与清扫路径
+    caption: The onboard camera shows grid lines and reflections (left). The schematic (right) shows the planned back-and-forth cleaning path, starting at the green circle
+      and ending at the orange square.
+    caption_zh: 左图为机载相机拍到的栅线与反光。右图为弓字形清扫路径示意，绿色圆点表示起点，橙色方块表示终点。机器人在板边转向换列，沿相邻路线反向清扫。
