@@ -2,13 +2,13 @@
   cover: rp-nero.jpg
   title: Bimanual Manipulation with Vision-Language-Action Models
   platform: AgileX NERO
-  tech: VLA, ACT
+  tech: π0.5, LingBot-VLA, GR00T, ACT
   text_en: I train bimanual policies using teleoperated demonstrations of placing fruit in a basket and arranging flowers. The left arm positions the vase, then the right inserts
     the white flowers followed by the pink one.
   caption: Two teleoperated demonstrations. The left arm places a banana in the basket (left). The right arm guides a pink flower into the vase (right).
   title_zh: 基于视觉语言动作模型的双臂协同操作
   platform_zh: 松灵 NERO
-  tech_zh: VLA、ACT
+  tech_zh: π0.5、LingBot-VLA、GR00T、ACT
   text_zh: 我通过主从遥操作采集水果入篮和插花示范，用于训练双臂操作策略。插花时，左臂摆放花瓶，右臂依次插入白花和粉花。
   caption_zh: 两项遥操作示教。左图为左臂将香蕉送入篮中，右图为右臂将粉花插入花瓶。
   media:
@@ -41,13 +41,13 @@
   cover: rp-h1.jpg
   title: Mobile Manipulation and Autonomous Task Execution
   platform: Zerith H1 Pro
-  tech: VLA, SLAM, Nav2, behavior trees
+  tech: π0.5, SLAM, Nav2, behavior trees
   text_en: I use behavior trees to coordinate navigation, object localization, and grasping in a voice-guided bottle delivery task. The pickup and release clips were recorded
     separately.
   caption: The gripper closes on the bottle at the table (left) and lines it up with the bin (right). These are separate recordings. The second starts with the bottle in hand.
   title_zh: 面向复杂场景的移动操作与自主任务执行
   platform_zh: Zerith H1 Pro
-  tech_zh: VLA、SLAM、Nav2、行为树
+  tech_zh: π0.5、SLAM、Nav2、行为树
   text_zh: 我用行为树协调导航、定位和抓取，目标是让机器人按语音指令到桌边取水瓶并送到指定位置。抓取与投放分两次录制。
   caption_zh: 左图为桌边抓取，右图为对准桶口。两段实拍独立录制，投放片段从机器人已经持瓶时开始。
   media:

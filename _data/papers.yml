@@ -8,9 +8,9 @@
   cover: assets/influenza.webp
   authors_bib: Liu, Qingbo and Xia, Yuanling and Guo, Yanbu and Li, Weihua
   coauthors: Yuanling Xia, Yanbu Guo, Weihua Li
-  blurb: Tracking antigenic drift in influenza requires quantifying antigenic differences between strains. We combined graph contrastive learning with positional embeddings
+  blurb: Tracking antigenic drift in influenza requires quantifying antigenic differences between strains. This study combined graph contrastive learning with positional embeddings
     to predict pairwise antigenic distances. Low-dimensional visualizations showed that antigenically similar strains formed distinct clusters with clear boundaries.
-  blurb_zh: 追踪流感病毒的抗原漂移，需要量化不同毒株的抗原差异。为此，我们结合图对比学习与位置编码预测毒株间的抗原距离。低维可视化显示，抗原性相近的毒株聚集成簇，簇间界限清晰。
-  summary: Tracking antigenic drift in influenza requires quantifying antigenic differences between strains. We combined graph contrastive learning with positional embeddings
-    to predict pairwise antigenic distances. Low-dimensional visualizations showed that antigenically similar strains formed distinct clusters with clear boundaries.
-  summary_zh: 追踪流感病毒的抗原漂移，需要量化不同毒株的抗原差异。为此，我们结合图对比学习与位置编码预测毒株间的抗原距离。低维可视化显示，抗原性相近的毒株聚集成簇，簇间界限清晰。
+  blurb_zh: 追踪流感病毒的抗原漂移，需要量化不同毒株的抗原差异。为此，结合图对比学习与位置编码预测毒株间的抗原距离。低维可视化显示，抗原性相近的毒株聚集成簇，簇间界限清晰。
+  summary: Tracking antigenic drift in influenza requires quantifying antigenic differences between strains. This study combined graph contrastive learning with positional
+    embeddings to predict pairwise antigenic distances. Low-dimensional visualizations showed that antigenically similar strains formed distinct clusters with clear boundaries.
+  summary_zh: 追踪流感病毒的抗原漂移，需要量化不同毒株的抗原差异。为此，结合图对比学习与位置编码预测毒株间的抗原距离。低维可视化显示，抗原性相近的毒株聚集成簇，簇间界限清晰。
