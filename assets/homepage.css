@@ -43,7 +43,8 @@ html[lang=en] .second-name{letter-spacing:.17em}
 .intro{padding:27px 32px 29px}
 .intro p{line-height:1.66;font-size:17px}
 .intro p+p{margin-top:12px}
-.intro a{font-weight:700}
+.intro a,.intro strong,#language,.robot-projects .rp-tech strong,.robot-projects .rp-actions a{font-weight:700;color:#000}
+.robot-projects .rp-actions .rp-icon{color:var(--accent)}
 h2{display:flex;gap:10px;align-items:center;font-size:19px;padding:16px var(--inset);border-bottom:1px solid var(--line)}
 h2 svg{width:21px;height:21px}
 .intro h2{padding:0 0 13px;border-bottom:0;font-size:27px;letter-spacing:-.35px}
