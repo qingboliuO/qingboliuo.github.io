@@ -60,12 +60,14 @@ permalink: /
     <section class="card intro" aria-labelledby="about">
       <h2 id="about"><span lang="en">About Me</span><span lang="zh-CN">个人简介</span></h2>
       <div lang="en">
-        <p>I’m <strong>{{ site.data.profile.primary_name }}</strong>, a PhD student in Artificial Intelligence at <a href="{{ site.data.profile.university_url }}">{{ site.data.profile.affiliation }}</a>.</p>
-        <p>{{ site.data.profile.intro }} {{ site.data.profile.bio }}</p>
+        <p>{{ site.data.profile.byline }}</p>
+        <p>{{ site.data.profile.intro }}</p>
+        <p>{{ site.data.profile.bio }}</p>
       </div>
       <div lang="zh-CN">
-        <p>我是<strong>{{ site.data.profile.secondary_name }}</strong>，目前在<a href="{{ site.data.profile.university_url }}">{{ site.data.profile.affiliation_zh }}</a>攻读人工智能专业博士学位。</p>
-        <p>{{ site.data.profile.intro_zh }}{{ site.data.profile.bio_zh }}</p>
+        <p>{{ site.data.profile.byline_zh }}</p>
+        <p>{{ site.data.profile.intro_zh }}</p>
+        <p>{{ site.data.profile.bio_zh }}</p>
       </div>
     </section>
     <section id="publications" class="card">
